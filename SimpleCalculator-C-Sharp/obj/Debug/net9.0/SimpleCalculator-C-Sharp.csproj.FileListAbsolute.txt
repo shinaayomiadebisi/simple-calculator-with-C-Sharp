@@ -1,0 +1,14 @@
+/Users/mac/Documents/Portfolio/Backend/C#/SimpleCalculator-C-Sharp/SimpleCalculator-C-Sharp/bin/Debug/net9.0/SimpleCalculator-C-Sharp
+/Users/mac/Documents/Portfolio/Backend/C#/SimpleCalculator-C-Sharp/SimpleCalculator-C-Sharp/bin/Debug/net9.0/SimpleCalculator-C-Sharp.deps.json
+/Users/mac/Documents/Portfolio/Backend/C#/SimpleCalculator-C-Sharp/SimpleCalculator-C-Sharp/bin/Debug/net9.0/SimpleCalculator-C-Sharp.runtimeconfig.json
+/Users/mac/Documents/Portfolio/Backend/C#/SimpleCalculator-C-Sharp/SimpleCalculator-C-Sharp/bin/Debug/net9.0/SimpleCalculator-C-Sharp.dll
+/Users/mac/Documents/Portfolio/Backend/C#/SimpleCalculator-C-Sharp/SimpleCalculator-C-Sharp/bin/Debug/net9.0/SimpleCalculator-C-Sharp.pdb
+/Users/mac/Documents/Portfolio/Backend/C#/SimpleCalculator-C-Sharp/SimpleCalculator-C-Sharp/obj/Debug/net9.0/SimpleCalculator-C-Sharp.GeneratedMSBuildEditorConfig.editorconfig
+/Users/mac/Documents/Portfolio/Backend/C#/SimpleCalculator-C-Sharp/SimpleCalculator-C-Sharp/obj/Debug/net9.0/SimpleCalculator-C-Sharp.AssemblyInfoInputs.cache
+/Users/mac/Documents/Portfolio/Backend/C#/SimpleCalculator-C-Sharp/SimpleCalculator-C-Sharp/obj/Debug/net9.0/SimpleCalculator-C-Sharp.AssemblyInfo.cs
+/Users/mac/Documents/Portfolio/Backend/C#/SimpleCalculator-C-Sharp/SimpleCalculator-C-Sharp/obj/Debug/net9.0/SimpleCalculator-C-Sharp.csproj.CoreCompileInputs.cache
+/Users/mac/Documents/Portfolio/Backend/C#/SimpleCalculator-C-Sharp/SimpleCalculator-C-Sharp/obj/Debug/net9.0/SimpleCalculator-C-Sharp.dll
+/Users/mac/Documents/Portfolio/Backend/C#/SimpleCalculator-C-Sharp/SimpleCalculator-C-Sharp/obj/Debug/net9.0/refint/SimpleCalculator-C-Sharp.dll
+/Users/mac/Documents/Portfolio/Backend/C#/SimpleCalculator-C-Sharp/SimpleCalculator-C-Sharp/obj/Debug/net9.0/SimpleCalculator-C-Sharp.pdb
+/Users/mac/Documents/Portfolio/Backend/C#/SimpleCalculator-C-Sharp/SimpleCalculator-C-Sharp/obj/Debug/net9.0/SimpleCalculator-C-Sharp.genruntimeconfig.cache
+/Users/mac/Documents/Portfolio/Backend/C#/SimpleCalculator-C-Sharp/SimpleCalculator-C-Sharp/obj/Debug/net9.0/ref/SimpleCalculator-C-Sharp.dll
