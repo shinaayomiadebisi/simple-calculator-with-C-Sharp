@@ -1,12 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "lF/3Cs01/IY=",
+  "dgSpecHash": "uolu5XtqSTA=",
   "success": true,
   "projectFilePath": "/Users/mac/Documents/Portfolio/Backend/C#/SimpleCalculator-C-Sharp/SimpleCalculator-C-Sharp/SimpleCalculator-C-Sharp.csproj",
-  "expectedPackageFiles": [
-    "/Users/mac/.nuget/packages/microsoft.netcore.app.ref/9.0.11/microsoft.netcore.app.ref.9.0.11.nupkg.sha512",
-    "/Users/mac/.nuget/packages/microsoft.aspnetcore.app.ref/9.0.11/microsoft.aspnetcore.app.ref.9.0.11.nupkg.sha512",
-    "/Users/mac/.nuget/packages/microsoft.netcore.app.host.osx-x64/9.0.11/microsoft.netcore.app.host.osx-x64.9.0.11.nupkg.sha512"
-  ],
+  "expectedPackageFiles": [],
   "logs": []
 }
