@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SimpleCalculator-C-Sharp")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+fe85aa4cdc10ddb3c71b047f796fd4add85eaa4f")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c0a54c941aaea1e768565d2aff78d75891077c2c")]
 [assembly: System.Reflection.AssemblyProductAttribute("SimpleCalculator-C-Sharp")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SimpleCalculator-C-Sharp")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
